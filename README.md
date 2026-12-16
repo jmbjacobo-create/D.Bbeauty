@@ -44,18 +44,18 @@ Los precios se editan directamente en `index.html`.
 | Manchas solares | Desde 50 € |
 | Micropigmentación de cejas | 60 € |
 
-## Imágenes
+## Imágenes y tipografías
 
-- `assets/optimized/espacio-db-beauty.jpg`: fotografía real del local facilitada por el propietario. Se ha optimizado para web, conservando la escena original.
-- `assets/optimized/hidrafacial-deluxe.jpg`: nueva imagen ilustrativa del tratamiento LED, generada con la herramienta integrada ImageGen.
-- `assets/optimized/carbon-peel-v2.jpg`: nueva imagen ilustrativa de Carbón Peel, generada con la herramienta integrada ImageGen.
-- Las demás fotografías de tratamientos se conservan del proyecto anterior. Son ilustrativas, no fotografías del personal ni resultados de clientes del centro.
-- Los iconos locales proceden de Lucide. Licencia en `assets/icons/LICENSE`.
+- El retrato, las manicuras y las imágenes de los tratamientos de `assets/estudio` proceden del [Instagram de D.B.Beauty](https://www.instagram.com/db.__beauty__/). Los archivos WebP están alojados con la web, sin depender de la disponibilidad de Instagram.
+- La foto de la cabina y la recepción (`assets/optimized/espacio-db-beauty.jpg`) fue facilitada por el propietario.
+- La imagen de fisioterapia (`assets/optimized/fisioterapia.jpg`) es ilustrativa. No representa al personal del centro.
+- Las fuentes Cormorant Garamond y DM Sans se sirven desde `assets/fonts` con sus licencias OFL. Los iconos son de Lucide, con licencia en `assets/icons/LICENSE`.
 
-### Prompt De Carbón Peel
+## Enlaces directos
 
-Use case: photorealistic-natural. Asset type: single editorial treatment photograph for D.B.Beauty salon price list. Create a high-end photorealistic close-up of a professional carbon peel laser facial. Adult woman lying on a pristine white towel, natural skin texture, thin matte black carbon lotion on cheeks and forehead, opaque protective metal eye shields secured safely over BOTH eyes. A practitioner's gloved hand holds a slim professional Q-switched laser handpiece with a small open spacer tip near the cheek. No large round radiofrequency applicator, no suction wand, no glowing sci-fi laser beam. White bright treatment room, soft natural daylight, minimalist clean composition. Landscape 3:2 crop; keep the face, carbon mask and laser tip centrally framed so a square crop is also clear. Whites, natural skin tones, charcoal accents. Premium editorial skincare photography, authentic restrained lighting, no artificial glossy skin, no candles or decorative flowers. No words, letters, logos, watermark, before/after, or claims.
+- `#servicios`: índice visual.
+- `#precios`: carta compacta. El botón «Ver con fotos» recupera las imágenes y detalles.
+- `#faciales`, `#unas`, `#mirada`, `#fisioterapia`, `#laser`: tarifas por categoría.
+- `#espacio`: el estudio.
 
-### Prompt Del Pack Deluxe
-
-Use case: photorealistic-natural. Asset type: high-end editorial illustrative image for an advanced facial treatment price list, landscape 3:2. A premium LED facial mask treatment in a bright white skincare room, close-up three-quarter view of an adult woman resting on pristine white towels and headband. A real rigid white LED mask lies securely on her face, clean visible openings for nose and mouth, opaque eye protection; restrained soft amber-red LED illumination visible only near mask edges. A practitioner's white-gloved hand gently adjusting the mask at the temple. Natural daylight, beautifully realistic white cotton and skin detail, polished but authentic premium editorial photography. Mask and face centered so they remain identifiable in a narrow vertical crop. Minimal white setting, no candles, no flowers, no product bottles, no text, no logo, no watermark. No futuristic glowing halo, no strong red room lighting, no invented medical claims.
+Las dos vistas comparten los mismos precios. Al modificarlos, actualizar también la tabla de este documento. La impresión desde el navegador muestra la carta sin fotografías.
